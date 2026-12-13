@@ -8,9 +8,9 @@ permissions: {}
 
 jobs:
   pr:
-    uses: securesign-pqc/ci/.github/workflows/pr.yaml@9a500d27d0ef80460b06e77965645b42637fecf8
+    uses: securesign-pqc/ci/.github/workflows/pr.yaml@91bd4c4a8dbe03a87d863bb4279ce82b5f9dcb4d
     with:
-      ci-ref: 9a500d27d0ef80460b06e77965645b42637fecf8
+      ci-ref: 91bd4c4a8dbe03a87d863bb4279ce82b5f9dcb4d
       image: true
     secrets:
       dispatch-app-id: ${{ secrets.SEALHOUSE_DISPATCH_APP_ID }}
