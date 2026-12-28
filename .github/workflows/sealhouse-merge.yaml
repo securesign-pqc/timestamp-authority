@@ -12,9 +12,9 @@ jobs:
       packages: write
       # The merge lane signs the image it pushes, keylessly.
       id-token: write
-    uses: securesign-pqc/ci/.github/workflows/merge.yaml@fec4038ac4c4007d83153bee2f848512476de7a5
+    uses: securesign-pqc/ci/.github/workflows/merge.yaml@ae66023acdd9e6dfe534c4c35ecab5c43d2212d5
     with:
-      ci-ref: fec4038ac4c4007d83153bee2f848512476de7a5
+      ci-ref: ae66023acdd9e6dfe534c4c35ecab5c43d2212d5
       image: true
     secrets:
       dispatch-app-id: ${{ secrets.SEALHOUSE_DISPATCH_APP_ID }}
